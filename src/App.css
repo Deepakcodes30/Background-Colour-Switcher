@@ -1,0 +1,47 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  height: screen;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.red {
+  height: 70px;
+  margin-top: 10px;
+  width: 70px;
+  border: 1px solid black;
+  background-color: red;
+}
+
+.blue {
+  margin-top: 10px;
+  height: 70px;
+  width: 70px;
+  border: 1px solid black;
+  background-color: blue;
+}
+
+.green {
+  margin-top: 10px;
+  height: 70px;
+  width: 70px;
+  border: 1px solid black;
+  background-color: green;
+}
+
+.yellow {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  height: 70px;
+  width: 70px;
+  border: 1px solid black;
+  background-color: yellow;
+}
